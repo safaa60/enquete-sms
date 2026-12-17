@@ -1,0 +1,79 @@
+{
+  "genere_le": "2026-12-17T16:00:00+00:00",
+  "note": "Fiche reconstruite à partir de rapports publics tiers (analyse passive). Le site n'a jamais été ouvert.",
+  "cible": {
+    "url": "https://information-ameli.help/",
+    "hote": "information-ameli.help",
+    "domaine": "information-ameli.help",
+    "tld": "help",
+    "chemin": "/"
+  },
+  "domaine": {
+    "creation": "2026-06-10T10:13:00Z",
+    "expiration": "2027-06-10T23:59:00Z",
+    "registrar": "Dynadot Inc (IANA 472)",
+    "ns": [
+      "ns1.dyna-ns.net",
+      "ns2.dyna-ns.net"
+    ],
+    "statut": []
+  },
+  "serveur": {
+    "ip": "45.74.47.19",
+    "org": "SLAYER GROUP LIMITED",
+    "asn": "AS213441",
+    "pays": "Allemagne",
+    "code_pays": "DE",
+    "ville": "Francfort-sur-le-Main"
+  },
+  "certificats": {
+    "nombre": 1,
+    "premier": {
+      "emis": "2026-06-10",
+      "expire": "2026-09-08",
+      "emetteur": "YR1"
+    },
+    "sous_domaines": []
+  },
+  "premier_signalement": "2026-07-21",
+  "virustotal": {
+    "malveillant": 17,
+    "suspect": 0,
+    "total": 33
+  },
+  "sources": [
+    "Gridinsoft, rapport du 24 juillet 2026 : https://fr.gridinsoft.com/online-virus-scanner/url/information_ameli-help"
+  ],
+  "erreurs": [
+    "Le chiffre 17/33 vient de Gridinsoft (33 moteurs), pas de VirusTotal",
+    "Date de 1er signalement = date de contrôle des moteurs (21 juillet), le vrai 1er signalement est peut-être plus tôt",
+    "Page en erreur 503 au moment du scan : contenu non capturé"
+  ],
+  "age_jours": 190,
+  "jours_creation_avant_signalement": 40,
+  "https": true,
+  "jours_creation_avant_certificat": -1,
+  "signaux": [
+    {
+      "niveau": "rouge",
+      "texte": "Le nom imite : Assurance Maladie"
+    },
+    {
+      "niveau": "orange",
+      "texte": "Le nom contient un mot qui met la pression (régulariser, vérifier...)"
+    },
+    {
+      "niveau": "orange",
+      "texte": "Extension .help très utilisée pour les arnaques"
+    },
+    {
+      "niveau": "orange",
+      "texte": "Serveur hors de France (Allemagne) pour un service français"
+    },
+    {
+      "niveau": "rouge",
+      "texte": "17/33 antivirus le classent malveillant"
+    }
+  ],
+  "score_risque": 80
+}

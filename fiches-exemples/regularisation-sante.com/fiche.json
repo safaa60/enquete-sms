@@ -1,0 +1,71 @@
+{
+  "genere_le": "2026-12-17T16:00:00+00:00",
+  "note": "Fiche reconstruite à partir de rapports publics tiers (analyse passive). Le site n'a jamais été ouvert.",
+  "cible": {
+    "url": "https://regularisation-sante.com/",
+    "hote": "regularisation-sante.com",
+    "domaine": "regularisation-sante.com",
+    "tld": "com",
+    "chemin": "/"
+  },
+  "domaine": {
+    "creation": "2026-05-29",
+    "expiration": "2027-05-29",
+    "registrar": "Hosting Concepts B.V. d/b/a Registrar.eu",
+    "abuse_registrar": null,
+    "statut": [],
+    "ns": []
+  },
+  "serveur": {
+    "ip": "185.242.3.35",
+    "org": "Felcloud",
+    "pays": "Allemagne",
+    "code_pays": "DE",
+    "asn": null,
+    "ville": null
+  },
+  "https": false,
+  "premier_signalement": "2026-06-07",
+  "virustotal": {
+    "malveillant": 11,
+    "suspect": 1,
+    "total": 92
+  },
+  "sources": [
+    "MalwareTips URL scan, contrôle du 7 juin 2026 : https://tools.malwaretips.com/url-scan/regularisation-sante.com"
+  ],
+  "erreurs": [
+    "ASN, serveurs DNS et certificats non publiés dans le rapport public",
+    "crt.sh, urlscan.io et RDAP non joignables depuis l'environnement de l'enquête : à relancer avec le script"
+  ],
+  "age_jours": 202,
+  "jours_creation_avant_signalement": 9,
+  "jours_creation_avant_certificat": null,
+  "signaux": [
+    {
+      "niveau": "rouge",
+      "texte": "Le nom imite : Assurance Maladie"
+    },
+    {
+      "niveau": "orange",
+      "texte": "Le nom contient un mot qui met la pression (régulariser, vérifier...)"
+    },
+    {
+      "niveau": "rouge",
+      "texte": "Signalé 9 jours après sa création : domaine jetable"
+    },
+    {
+      "niveau": "orange",
+      "texte": "Serveur hors de France (Allemagne) pour un service français"
+    },
+    {
+      "niveau": "orange",
+      "texte": "Pas de certificat HTTPS"
+    },
+    {
+      "niveau": "rouge",
+      "texte": "11/92 antivirus le classent malveillant"
+    }
+  ],
+  "score_risque": 100
+}

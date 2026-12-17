@@ -1,0 +1,68 @@
+{
+  "genere_le": "2026-12-17T16:00:00+00:00",
+  "note": "Fiche reconstruite à partir de rapports publics tiers (analyse passive). Le site n'a jamais été ouvert.",
+  "cible": {
+    "url": "https://laposte-reprogrammerlalivraison.vercel.app/",
+    "hote": "laposte-reprogrammerlalivraison.vercel.app",
+    "domaine": "laposte-reprogrammerlalivraison.vercel.app",
+    "tld": "app",
+    "chemin": "/"
+  },
+  "domaine": {
+    "registrar": "(sous-domaine gratuit de Vercel, pas d'achat de domaine)"
+  },
+  "serveur": {
+    "ip": "64.29.17.131",
+    "org": "Vercel, Inc (CDN partagé)",
+    "pays": "États-Unis",
+    "code_pays": "US"
+  },
+  "certificats": {
+    "nombre": 1,
+    "premier": {
+      "emis": "2026-06-28",
+      "expire": "2026-09-26",
+      "emetteur": "Google Trust Services WR1 (certificat *.vercel.app)"
+    },
+    "sous_domaines": []
+  },
+  "https": true,
+  "virustotal": {
+    "malveillant": 13,
+    "suspect": 0,
+    "total": 92
+  },
+  "sources": [
+    "MalwareTips URL scan, contrôle du 18 août 2026 : https://tools.malwaretips.com/url-scan/laposte-reprogrammerlalivraison.vercel.app"
+  ],
+  "erreurs": [
+    "Date de création inconnue (sous-domaine Vercel)",
+    "Page déjà supprimée (404) au moment du scan"
+  ],
+  "age_jours": null,
+  "jours_creation_avant_signalement": null,
+  "jours_creation_avant_certificat": null,
+  "signaux": [
+    {
+      "niveau": "rouge",
+      "texte": "Le nom imite : La Poste"
+    },
+    {
+      "niveau": "orange",
+      "texte": "Le nom contient un mot qui met la pression (régulariser, vérifier...)"
+    },
+    {
+      "niveau": "orange",
+      "texte": "Hébergé sur une plateforme gratuite (mise en ligne en 1 minute)"
+    },
+    {
+      "niveau": "orange",
+      "texte": "Serveur hors de France (États-Unis) pour un service français"
+    },
+    {
+      "niveau": "rouge",
+      "texte": "13/92 antivirus le classent malveillant"
+    }
+  ],
+  "score_risque": 80
+}
